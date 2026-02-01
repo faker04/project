@@ -4,6 +4,8 @@ import { DiaryDispatchContext } from "./../App.js";
 
 import MyHeader from "./MyHeader";
 import MyButton from "./MyButton";
+import MyInput from "./MyInput";
+import MyTextarea from "./MyTextarea";
 import EmotionItem from "./EmotionItem";
 
 import { getStringDate } from "../util/date.js";
@@ -80,7 +82,7 @@ const DiaryEditor = ({ isEdit, originData }) => {
         <section>
           <h4>오늘은 언제인가요?</h4>
           <div className="input_box">
-            <input
+            <MyInput
               className="input_date"
               value={date}
               onChange={(e) => setDate(e.target.value)}
@@ -104,7 +106,7 @@ const DiaryEditor = ({ isEdit, originData }) => {
         <section>
           <h4>오늘의 일기</h4>
           <div className="input_box text_wrapper">
-            <textarea
+            <MyTextarea
               placeholder="오늘은 어땠나요"
               ref={contentRef}
               value={content}

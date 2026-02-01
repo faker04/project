@@ -66,6 +66,18 @@ body {
   color: white;
 }
 
+/* MySelect */
+
+.MySelect {
+  border: none;
+  border-radius: 5px;
+  background-color: #ececec;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-family: "Nanum Pen Script";
+  font-size: 18px;
+}
+
 /* HEADER */
 
 header {
@@ -99,6 +111,111 @@ header .head_btn_right {
 
 header button {
   font-family: "Nanum Pen Script";
+}
+
+/* Pub / CopyableCode */
+
+.PubPage section.PubSection {
+  margin-top: 30px;
+  margin-bottom: 40px;
+}
+
+.PubPage h4 {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.PubPreviewRow {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+@media (min-width: 650px) {
+  .PubPreviewRow {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+
+.PubPreview {
+  border: 1px solid #e2e2e2;
+  border-radius: 8px;
+  padding: 14px;
+  background: #fafafa;
+}
+
+.PubStack {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.PubHint {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #666;
+}
+
+.PubPage input {
+  border: none;
+  border-radius: 5px;
+  background-color: #ececec;
+  padding: 10px 14px;
+  font-family: "Nanum Pen Script";
+  font-size: 20px;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.PubPage textarea {
+  font-family: "Nanum Pen Script";
+  font-size: 20px;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 160px;
+  resize: vertical;
+  border: none;
+  border-radius: 5px;
+  background-color: #ececec;
+  padding: 14px;
+}
+
+.CopyableCode {
+  border: 1px solid #e2e2e2;
+  border-radius: 8px;
+  background: white;
+  overflow: hidden;
+}
+
+.CopyableCode .top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 10px;
+  border-bottom: 1px solid #e2e2e2;
+  background: #fafafa;
+}
+
+.CopyableCode .title {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.CopyableCode pre {
+  margin: 0;
+  padding: 12px;
+  overflow: auto;
+  background: #101216;
+  color: #e8e8e8;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.CopyableCode code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
 }
 
 /* DiaryList */
